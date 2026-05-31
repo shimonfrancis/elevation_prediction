@@ -1,0 +1,21 @@
+# Vegetation Height Prediction (Canopy Height Model) Tasks
+
+- [x] **Phase 1: Environment & Dependency Setup**
+  - [x] Update `pyproject.toml` with geospatial and machine learning dependencies
+  - [x] Sync the python virtual environment using `uv sync`
+- [x] **Phase 2: Configuration and Directory Structures**
+  - [x] Implement `config.py` defining pilot coordinates (Oregon AOI), directories, and bands
+- [x] **Phase 3: Data Acquisition (NASA & Planetary Computer)**
+  - [x] Implement GEDI L2A downloader in `data_acquisition.py` (via `earthaccess`)
+  - [x] Implement Sentinel-2 cloud-masked composite generator in `data_acquisition.py` (via `pystac-client`)
+- [x] **Phase 4: GEDI-Sentinel Spatial Alignment**
+  - [x] Implement GEDI HDF5 parser and quality filter in `alignment.py`
+  - [x] Implement Sentinel-2 pixel and neighborhood texture extraction at GEDI coordinates in `alignment.py`
+- [x] **Phase 5: Model Training (Geo AI Engine)**
+  - [x] Implement spatial splitting, model training (Random Forest/LightGBM) and metrics evaluation in `train.py`
+- [x] **Phase 6: Yearly Inference and GeoTIFF Generation**
+  - [x] Implement block-by-block spatial prediction and export to 10m UTM GeoTIFFs in `inference.py`
+- [x] **Phase 7: System Integration & CLI Orchestrator**
+  - [x] Write the orchestration logic in `main.py` to run the entire pipeline end-to-end
+- [/] **Phase 8: Workflow Testing and Validation Scripts**
+  - [/] Create `test_workflow.py` to automate testing of each component, verify shape alignments, check raster metadata, and check model predictions

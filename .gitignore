@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Security & Credentials
+.env
+
+# Large Geospatial Data & Outputs
+data/
+
+# Machine Learning tracking databases
+mlruns/
+
+.antigravitycli
+logs
+mlflow.db
+.python-version
+
